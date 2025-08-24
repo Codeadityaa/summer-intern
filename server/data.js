@@ -1,0 +1,1 @@
+export const users = []; export const jobs = [ { id:'1', title:'Frontend Developer', company:'Acme', location:'Remote', salary:'₹6 LPA', experience:'2 yrs', description:'Work with React' }, { id:'2', title:'Backend Developer', company:'Beta', location:'Bengaluru', salary:'₹8 LPA', experience:'3 yrs', description:'Work with Node.js' } ];

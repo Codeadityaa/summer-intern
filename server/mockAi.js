@@ -1,0 +1,1 @@
+export async function recommendJobsFromText(text){ const lower=(text||'').toLowerCase(); const skills=[]; if(lower.includes('react')) skills.push('React'); if(lower.includes('node')) skills.push('Node.js'); return { skills, recommendations:[ { title:'Frontend Dev', reason:'React' }, { title:'Backend Dev', reason:'Node' } ] }; }
